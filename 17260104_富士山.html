@@ -1,0 +1,36 @@
+<html>
+  <head>
+    <script src="https://aframe.io/releases/1.4.0/aframe.min.js"></script>
+  </head>
+  <body>
+    <a-scene>
+      <a-sky color="hsl(210, 60%, 75%)"></a-sky>
+
+     湖 <a-plane position="0 0 -8" rotation="-90 0 0" width="30" height="30" 
+               color="#6FA8DC" metalness="0.6" roughness="0.15"></a-plane>
+
+     山 <a-cone position="0 1 -12" height="6.0" radius-bottom="7" radius-top="0.6" 
+              color="#4A5A8A" roughness="1"></a-cone>
+
+    雪 <a-cone position="0 3.0 -12" height="2.0" radius-bottom="2.75" radius-top="0.61" 
+              color="#FFFFFF" roughness="1"></a-cone>
+
+      <a-sphere position="4 4 -12" radius="0.7" 
+                color="#FF8000" emissive="#FF9A3C"></a-sphere>
+
+    雲  <a-sphere position="-3 3.5 -10" radius="0.6" color="#FFFFFF" opacity="0.75"></a-sphere>
+      <a-sphere position="-2.4 3.5 -10" radius="0.5" color="#FFFFFF" opacity="0.75"></a-sphere>
+      <a-sphere position="-2.7 3.8 -10" radius="0.5" color="#FFFFFF" opacity="0.75"></a-sphere>
+
+      <a-sphere position="-4 3.5 -10" radius="0.6" color="#FFFFFF" opacity="0.75"></a-sphere>
+      <a-sphere position="-3.5 3.5 -10" radius="0.5" color="#FFFFFF" opacity="0.75"></a-sphere>
+      <a-sphere position="-3.7 3.8 -10" radius="0.7" color="#FFFFFF" opacity="0.75"></a-sphere>
+      <!灰色の雲じゃなく透明感ある雲を意識した>
+      <a-cone position="-2.5 0.5 -7" height="1.5" radius-bottom="0.6" color="#2E6B34" roughness="0.9"></a-cone>
+      <a-cylinder position="-2.5 -0.3 -7" height="0.4" radius="0.15" color="#5C4033"></a-cylinder>
+
+      <a-cone position="2.8 0.6 -7" height="1.8" radius-bottom="0.7" color="#2E6B34" roughness="0.9"></a-cone>
+      <a-cylinder position="2.8 -0.4 -7" height="0.4" radius="0.15" color="#5C4033"></a-cylinder>
+    </a-scene>
+  </body>
+</html>
